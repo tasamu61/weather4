@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>weather4</title><link rel="stylesheet" href="weather.css"><script src="weather.js" defer></script></head>
+<body><main><header><h1>weather4</h1><span id="place">横浜</span><button id="loc">現在地</button></header><form id="search"><input id="query" placeholder="都市名（横浜、Cozumelなど）" required minlength="2"><button>検索</button></form><select id="results" hidden aria-label="検索候補"></select><nav><button data-mode="2+2">2+2</button><button data-mode="7">7</button><button data-mode="2+7">2+7</button><span class="spacer"></span><button id="prev">←</button><button id="today">今日</button><button id="next">→</button></nav><div id="status" role="status">取得中…</div><div id="chart"></div><footer><a href="https://open-meteo.com/">Weather data: Open-Meteo</a><span>©2026 tasamu</span></footer></main></body></html>
